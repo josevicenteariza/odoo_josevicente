@@ -35,3 +35,12 @@ __pycache__/
 
 # Ignorar carpetas de IDEs (opcional pero recomendado)
 .vscode/
+
+
+# Datos persistentes y filestores de trabajo
+/data/dataPostgreSQL/
+/data/odoo/filestore/
+/data/odoo/sessions/
+/data/filestore_final/
+/data/recuperacion_filestore/
+/data/dataPostgreSQL_copia/

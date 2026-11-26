@@ -1,4 +1,3 @@
-
 #!/bin/bash
 # Restauración segura de la BD Odoo desde un dump SQL plano (nombre fijo)
 # Funciona tanto si los servicios estaban en 'stop' como si se hizo 'down' antes.

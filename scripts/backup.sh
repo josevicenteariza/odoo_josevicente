@@ -32,7 +32,7 @@ echo "Backup completado: ${BACKUP_SQL}"
 
 # Comprimimos el contenido de la carpeta filestore
 echo "==> Empaquetando Filestore ..."
-tar -czf "${BACKUP_DIR}/filestore.tar.gz" -C ./data/odoo/filestore .
+tar -czf "${BACKUP_DIR}/filestore.tar.gz" -C ./data/odoo/filestore postgres_josevicente
 echo "==> Filestore empaquetado..."
 
 echo "==> Arrancando Odoo de nuevo..."
